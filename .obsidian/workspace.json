@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "59c97f6a09310b83",
+    "type": "split",
+    "children": [
+      {
+        "id": "5621b6fb539c3826",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "54a340d661a8031f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Development/GameOC-MVP-Phase-NEW-1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GameOC-MVP-Phase-NEW-1"
+            }
+          },
+          {
+            "id": "069a5b90ad871f79",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Development/GameOC-MVP-Phase-NEW-1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GameOC-MVP-Phase-NEW-1"
+            }
+          },
+          {
+            "id": "60dbd2c652cec8ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Development/GameOC-MVP-Phase-NEW-3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GameOC-MVP-Phase-NEW-3"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e0790170ca1151e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "edda988d5f7672db",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd173fe9052cd8bb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "288fb884fbb40b6a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "9d59c752e7b8d4e3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 281.5
+  },
+  "right": {
+    "id": "87e3929e4405ef94",
+    "type": "split",
+    "children": [
+      {
+        "id": "5aabd41daa0f05cd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a3af7012faa85cf",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AI_PROMPT_STORAGE.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "AI_PROMPT_STORAGE 的反向链接列表"
+            }
+          },
+          {
+            "id": "a8fcf8e01246aa44",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Development/GameOC-MVP-Phase-NEW-3.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "GameOC-MVP-Phase-NEW-3 的出链列表"
+            }
+          },
+          {
+            "id": "6397813424910a17",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1395e5922de6aff0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "a48ce30d9b72d997",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Development/GameOC-MVP-Phase-NEW-3.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "GameOC-MVP-Phase-NEW-3 的大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "60dbd2c652cec8ed",
+  "lastOpenFiles": [
+    "DasSpiel/saves/autosave.tmp",
+    "DasSpiel/saves/autosave",
+    "DasSpiel/saves/autosave0",
+    "Development/GameOC-MVP-Phase-NEW-2.md",
+    "Development/GameOC-MVP-Phase-NEW-3.md",
+    "Development/Novel_World Settings.md",
+    "DasSpiel/ai/__pycache__/h_scenes_data.cpython-312.pyc",
+    "DasSpiel/ai/h_scenes_data.py",
+    "DasSpiel/engine/__pycache__/multi_companion_narrator.cpython-312.pyc",
+    "DasSpiel/data/__pycache__/companion_definitions.cpython-312.pyc",
+    "Development/GameOC-MVP-Phase-NEW-1.md",
+    "Development/GameOC_MVP_Phase5_Step6_Acceptance.md",
+    "DasSpiel/engine/multi_companion_narrator.py",
+    "DasSpiel/data/companion_definitions.py",
+    "tests/__pycache__/test_schema_version.cpython-312.pyc",
+    "DasSpiel/data/__pycache__/schema_version.cpython-312.pyc",
+    "WorkflowDiagnosis.md",
+    "memory.md",
+    "Development/GameOC.md",
+    "Development/GameOC_MVP_Phase5_Step6.md",
+    "Development/GameOC_Feasibility_Analysis.md",
+    "Development/GameOC_MVP_Phase5_Plan.md",
+    "Development/GameOC_MVP_Next_Steps.md",
+    "Development/DEEPSEEK_SETUP.md",
+    "GameOC_MVP_Phase5_Step6_Acceptance.md",
+    "GameOC_MVP_Phase5_Step2.md",
+    "GameOC_MVP_Phase4_Acceptance.md",
+    "GameOC_MVP_Phase2_Acceptance.md",
+    "GameOC_MVP.md",
+    "GameOC_Feasibility_Analysis.md",
+    "DEEPSEEK_SETUP.md",
+    "GameOC_MVP_Phase5_Step6.md",
+    "GameOC_MVP_Phase5_Step5_Acceptance.md",
+    "GameOC_MVP_Phase5_Acceptance.md",
+    "GameOC_MVP_Phase5_Plan.md",
+    "memory/2026-07-20.md"
+  ]
+}

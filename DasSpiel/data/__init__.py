@@ -1,0 +1,1 @@
+from .npcs import NPCS

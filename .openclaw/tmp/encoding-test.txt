@@ -1,0 +1,4 @@
+# 中文编码测试 - Encoding Test
+# 这是一行中文注释
+print("你好世界 Hello World")
+# 测试符号：①②③④⑤ →←↑↓ 「」『』

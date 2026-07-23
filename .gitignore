@@ -1,0 +1,12 @@
+# Local credentials — never publish these files.
+DEEPSEEK_API_KEY.txt
+**/DEEPSEEK_API_KEY.txt
+.env
+.env.*
+!.env.example
+
+# Runtime saves and transient files.
+DasSpiel/saves/
+*.tmp
+__pycache__/
+*.py[cod]

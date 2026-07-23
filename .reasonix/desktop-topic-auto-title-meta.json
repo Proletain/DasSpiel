@@ -1,0 +1,74 @@
+{
+  "topic_20260719-124956_830ab501d115e2d6": {
+    "stage": 1,
+    "userTurns": 1,
+    "basisHash": "e9f9114623af4ab9",
+    "updatedAt": 1784465446350
+  },
+  "topic_20260719-150931_12e3c82f68882f31": {
+    "stage": 1,
+    "userTurns": 1,
+    "basisHash": "7f5b72f8aba29b08",
+    "updatedAt": 1784473821258
+  },
+  "topic_20260720-053414_7f362bc5fc236217": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "f1f7fc420f242f64",
+    "updatedAt": 1784526885873
+  },
+  "topic_20260720-081503_72f54c598c658451": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "0ed162f5be3468f2",
+    "updatedAt": 1784537708696
+  },
+  "topic_20260720-123457_0b7301a7fd1f0288": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "d31b151bd80865d0",
+    "updatedAt": 1784556665879
+  },
+  "topic_20260721-063825_53eb0a4c265dde25": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "47f1bbf92c1984f4",
+    "updatedAt": 1784640323831
+  },
+  "topic_20260721-132605_9d7df4427a0fb698": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "ebbeb347d101c0d0",
+    "updatedAt": 1784640557440
+  },
+  "topic_20260721-132810_2793e1bbfaa00952": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "3cab977b41b82990",
+    "updatedAt": 1784641341882
+  },
+  "topic_20260721-135821_dbceab46a1b15ce8": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "812e9e090f5d9f11",
+    "updatedAt": 1784643542792
+  },
+  "topic_20260721-151622_fa9fc16e5266abd1": {
+    "stage": 1,
+    "userTurns": 1,
+    "basisHash": "7469b33563fef221",
+    "updatedAt": 1784647201394
+  },
+  "topic_20260722-143858_1b92309b83fa94ab": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "83cb3b829ee1cf97",
+    "updatedAt": 1784732967709
+  },
+  "topic_20260722-160611_ffd9999372da04b5": {
+    "stage": 3,
+    "userTurns": 3,
+    "basisHash": "d6c9caeff0ef4e39",
+    "updatedAt": 1784769534869
+  }
+}
